@@ -81,7 +81,7 @@ export default function HomePage() {
           {who.map((i, idx) => (
             <Reveal key={i.slug} delay={idx * 90}>
               <Link href={`/industries#${i.slug}`} className="group block">
-                <ConceptFrame variant={i.scene} label="Illustrative" className="aspect-[4/5]" />
+                <ConceptFrame variant={i.scene} label="Illustrative" seed={i.slug} className="aspect-[4/5]" />
                 <h3 className="mt-5 font-serif text-3xl transition-colors group-hover:text-moss">{i.title}</h3>
                 <p className="mt-2 text-[0.95rem] leading-relaxed text-fg/70">{i.short}</p>
                 <span className="link-arrow mt-4">
@@ -160,7 +160,7 @@ export default function HomePage() {
         <div className="mt-14 grid gap-x-6 gap-y-12 md:grid-cols-2">
           {concepts.map((c, i) => (
             <Reveal key={c.title} delay={(i % 2) * 100}>
-              <ConceptFrame variant={c.scene} label={c.label} className="aspect-[16/10]" />
+              <ConceptFrame variant={c.scene} label={c.label} seed={c.title} className="aspect-[16/10]" />
               <h3 className="mt-5 font-serif text-3xl">{c.title}</h3>
               <p className="mt-2 max-w-md text-[0.95rem] leading-relaxed text-fg/70">{c.text}</p>
             </Reveal>
@@ -229,7 +229,7 @@ export default function HomePage() {
               Reimagine. <span className="text-lime">Rebuild.</span> Transform.
             </h2>
             <p className="mt-6 max-w-md text-lg leading-relaxed text-fg/70">
-              Drag the slider to compare a tired property with a reimagined one. This is an <strong className="text-fg">illustrative design</strong> —
+              Drag the slider to compare a tired property with a reimagined one. This is an <strong className="text-fg">illustrative example</strong> using a stock photograph —
               genuine before-and-after photographs will appear here once real projects are completed.
             </p>
             <div className="mt-8">
@@ -240,7 +240,7 @@ export default function HomePage() {
             <BeforeAfter
               before={<Landscape variant="resort" worn label="Illustrative: a run-down resort before renovation" />}
               after={<Landscape variant="resort" label="Illustrative: the same resort after reimagining" />}
-              note="Illustrative design — not a real project or client."
+              note="Illustrative — one stock photograph shown in two colour treatments. Not a real project or client."
             />
           </Reveal>
         </div>
@@ -258,7 +258,7 @@ export default function HomePage() {
           {articles.slice(0, 3).map((a, i) => (
             <Reveal key={a.slug} delay={i * 90}>
               <Link href={`/knowledge-hub/${a.slug}`} className="group block">
-                <ConceptFrame variant={a.scene} label="Illustrative" className="aspect-[4/3]" />
+                <ConceptFrame variant={a.scene} label="Illustrative" seed={a.slug} className="aspect-[4/3]" />
                 <p className="eyebrow mt-5">{a.category}</p>
                 <h3 className="mt-2 font-serif text-2xl leading-snug transition-colors group-hover:text-moss">{a.title}</h3>
                 <p className="mt-2 text-sm text-fg/60">{a.readTime}</p>

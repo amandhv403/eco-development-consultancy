@@ -49,7 +49,7 @@ export default function ResortHomestayPage() {
         <div className="mt-14 grid gap-x-6 gap-y-12 md:grid-cols-2 lg:grid-cols-3">
           {types.map((t, i) => (
             <Reveal key={t.title} delay={(i % 3) * 80}>
-              <ConceptFrame variant={t.scene} label={t.label} className="aspect-[4/3]" />
+              <ConceptFrame variant={t.scene} label={t.label} seed={t.title} className="aspect-[4/3]" />
               <h3 className="mt-5 font-serif text-2xl">{t.title}</h3>
               <p className="mt-1.5 text-[0.95rem] leading-relaxed text-fg/70">{t.text}</p>
             </Reveal>

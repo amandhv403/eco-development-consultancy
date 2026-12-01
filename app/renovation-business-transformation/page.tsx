@@ -56,14 +56,14 @@ export default function RenovationPage() {
         <div className="grid items-end gap-8 lg:grid-cols-[1fr_auto]">
           <SectionHead bold eyebrow="Before & after" title="Drag to transform." />
           <p className="max-w-sm text-sm text-fg/60">
-            Illustrative design only — not a real project or client. Genuine before-and-after photography will be used here once available.
+            Illustrative example using a stock photograph — not a real project or client. Genuine before-and-after photography will be used here once available.
           </p>
         </div>
         <Reveal className="mt-10">
           <BeforeAfter
             before={<Landscape variant="resort" worn label="Illustrative: tired resort before renovation" />}
             after={<Landscape variant="resort" label="Illustrative: the same resort reimagined" />}
-            note="Illustrative design — not a real project."
+            note="Illustrative — one stock photograph shown in two colour treatments. Not a real project."
           />
         </Reveal>
       </Section>

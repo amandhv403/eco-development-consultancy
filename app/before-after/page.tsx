@@ -34,14 +34,14 @@ export default function BeforeAfterPage() {
           <BeforeAfter
             before={<Landscape variant="treehouse" worn label="Illustrative: tired retreat before" />}
             after={<Landscape variant="treehouse" label="Illustrative: reimagined retreat after" />}
-            note="Illustrative design — not a real project or client."
+            note="Illustrative — one stock photograph shown in two colour treatments. Not a real project or client."
           />
         </Reveal>
         <Reveal className="mt-12 max-w-5xl">
           <BeforeAfter
             before={<Landscape variant="resort" worn label="Illustrative: tired resort before" />}
             after={<Landscape variant="resort" label="Illustrative: reimagined resort after" />}
-            note="Illustrative design — not a real project or client."
+            note="Illustrative — one stock photograph shown in two colour treatments. Not a real project or client."
           />
         </Reveal>
       </Section>
@@ -49,7 +49,7 @@ export default function BeforeAfterPage() {
       <Section theme="t-light" tight>
         <div className="max-w-3xl">
           <ScopeNote title="Our rule for before & after">
-            We only use genuine transformation photographs of real projects, with the owner’s permission. Until those exist, this page shows labelled illustrations and nothing else.
+            We only use genuine transformation photographs of real projects, with the owner’s permission. Until those exist, this page shows clearly labelled illustrative examples and nothing else.
           </ScopeNote>
         </div>
       </Section>

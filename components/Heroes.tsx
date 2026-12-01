@@ -33,6 +33,7 @@ export function NatureHero({
   secondary,
   tall = false,
   scrollCue = false,
+  seed,
 }: {
   eyebrow?: string;
   title: React.ReactNode;
@@ -42,11 +43,12 @@ export function NatureHero({
   secondary?: Cta;
   tall?: boolean;
   scrollCue?: boolean;
+  seed?: string | number;
 }) {
   return (
     <section className="t-forest relative isolate overflow-hidden bg-bg text-fg">
       <div className="absolute -inset-y-6 inset-x-0 -z-20 animate-drift">
-        <Landscape variant={scene} />
+        <Landscape variant={scene} seed={seed} priority sizes="100vw" />
       </div>
       <div className="absolute inset-0 -z-10 bg-gradient-to-t from-forest/90 via-forest/45 to-forest/15" />
       <div className="absolute inset-0 -z-10 bg-gradient-to-r from-forest/55 via-transparent to-transparent" />
@@ -58,7 +60,7 @@ export function NatureHero({
         {lead && <p className="mt-7 max-w-2xl text-lg leading-relaxed text-fg/85 md:text-xl">{lead}</p>}
         <Ctas primary={primary} secondary={secondary} />
         <div className="mt-10 flex items-end justify-between gap-6">
-          <p className="text-[0.68rem] font-semibold uppercase tracking-[0.18em] text-fg/60">Illustrative artwork</p>
+          <p className="text-[0.68rem] font-semibold uppercase tracking-[0.18em] text-fg/60">Stock photography · Illustrative</p>
           {scrollCue && (
             <div className="hidden items-center gap-3 text-[0.7rem] font-semibold uppercase tracking-[0.22em] text-fg/80 md:flex" aria-hidden>
               Scroll
@@ -82,6 +84,7 @@ export function DarkHero({
   primary,
   secondary,
   ticker,
+  seed,
 }: {
   eyebrow?: string;
   title: React.ReactNode;
@@ -90,11 +93,12 @@ export function DarkHero({
   primary?: Cta;
   secondary?: Cta;
   ticker?: string[];
+  seed?: string | number;
 }) {
   return (
     <section className="t-dark relative isolate overflow-hidden bg-bg text-fg">
       <div className="absolute inset-0 -z-10 opacity-60 md:left-[28%]">
-        <Landscape variant={scene} />
+        <Landscape variant={scene} seed={seed} priority sizes="100vw" />
       </div>
       <div className="absolute inset-0 -z-10 bg-gradient-to-r from-olive via-olive/85 to-olive/10" />
       <Container className="min-h-[78svh] pb-14 pt-24 md:pt-32">
@@ -134,6 +138,7 @@ export function SplitHero({
   secondary,
   bold = false,
   caption = "Concept · Illustrative",
+  seed,
 }: {
   eyebrow?: string;
   title: React.ReactNode;
@@ -144,6 +149,7 @@ export function SplitHero({
   secondary?: { href: string; label: string };
   bold?: boolean;
   caption?: string;
+  seed?: string | number;
 }) {
   return (
     <section className={`${theme} bg-bg text-fg`}>
@@ -167,7 +173,7 @@ export function SplitHero({
             )}
           </div>
         </div>
-        <ConceptFrame variant={scene} label={caption} className="aspect-[4/3] w-full lg:aspect-[5/5]" />
+        <ConceptFrame variant={scene} label={caption} seed={seed} sizes="(min-width: 1024px) 45vw, 100vw" className="aspect-[4/3] w-full lg:aspect-[5/5]" />
       </Container>
     </section>
   );

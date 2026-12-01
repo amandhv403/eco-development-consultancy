@@ -185,7 +185,7 @@ export function CtaBand({
   return (
     <section className={`${theme} relative overflow-hidden bg-bg text-fg`}>
       <div className="absolute inset-0 opacity-30" aria-hidden>
-        <Landscape variant={scene} />
+        <Landscape variant={scene} sizes="100vw" />
       </div>
       <div className="absolute inset-0 bg-bg/75" aria-hidden />
       <Container className="relative py-24 md:py-32">

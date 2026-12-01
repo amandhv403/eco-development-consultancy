@@ -109,7 +109,7 @@ export default function ProjectsPage() {
         <div className="mt-12 grid gap-4 sm:grid-cols-2 lg:grid-cols-4">
           {inspirations.slice(0, 8).map((i, idx) => (
             <Reveal key={i.title} delay={(idx % 4) * 70}>
-              <ConceptFrame variant={i.scene} label={i.label} className="aspect-[4/5]" />
+              <ConceptFrame variant={i.scene} label={i.label} seed={i.title} className="aspect-[4/5]" />
               <p className="mt-3 font-serif text-xl">{i.title}</p>
             </Reveal>
           ))}

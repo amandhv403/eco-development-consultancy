@@ -54,6 +54,7 @@ export default async function ServicePage({ params }: Props) {
       <SplitHero
         theme={t.hero}
         scene={s.scene}
+        seed={s.slug}
         bold={dark}
         eyebrow={`Service ${String(s.n).padStart(2, "0")} · ${cat?.title ?? ""}`}
         title={s.title}
@@ -113,11 +114,11 @@ export default async function ServicePage({ params }: Props) {
       </Section>
 
       <Section theme={t.alt} tight>
-        <SectionHead eyebrow="Visual examples" title="What this can look like." lead="Illustrations for inspiration only. They are not completed projects." />
+        <SectionHead eyebrow="Visual examples" title="What this can look like." lead="Stock photography for inspiration only. These are not completed projects." />
         <div className="mt-10 grid gap-4 md:grid-cols-3">
           {(exampleScenes[s.category] ?? exampleScenes.development).map((v, i) => (
             <Reveal key={v + i} delay={i * 90}>
-              <ConceptFrame variant={v} label="Illustrative" className="aspect-[4/3]" />
+              <ConceptFrame variant={v} label="Illustrative" seed={s.slug + i} className="aspect-[4/3]" />
             </Reveal>
           ))}
         </div>

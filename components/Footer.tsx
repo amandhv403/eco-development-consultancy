@@ -66,6 +66,9 @@ export function Footer() {
               <li>
                 <Link href="/knowledge-hub" className="text-fg/80 hover:text-fg">Knowledge Hub</Link>
               </li>
+              <li>
+                <Link href="/photo-credits" className="text-fg/80 hover:text-fg">Photo Credits</Link>
+              </li>
             </ul>
           </div>
 
@@ -119,7 +122,7 @@ export function Footer() {
             © {new Date().getFullYear()} {brand.name}. All rights reserved. Serving {brand.country} with an international outlook.
           </p>
           <p className="max-w-xl md:text-right">
-            Images marked “Concept”, “Inspiration” or “Illustrative” are not completed projects. Services involving licensed architectural, engineering, legal or specialist work are delivered by appropriately licensed professionals.
+            Photographs are royalty-free stock images (see photo credits). Images marked “Concept”, “Inspiration” or “Illustrative” are not completed projects. Services involving licensed architectural, engineering, legal or specialist work are delivered by appropriately licensed professionals.
           </p>
         </div>
       </div>

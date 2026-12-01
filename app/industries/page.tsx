@@ -43,7 +43,7 @@ export default function IndustriesPage() {
         <Section key={ind.slug} id={ind.slug} theme={themes[idx % 2]}>
           <div className={`grid items-center gap-12 lg:grid-cols-2 lg:gap-20 ${idx % 2 ? "lg:[&>*:first-child]:order-2" : ""}`}>
             <Reveal>
-              <ConceptFrame variant={ind.scene} label="Illustrative" className="aspect-[5/4]" />
+              <ConceptFrame variant={ind.scene} label="Illustrative" seed={ind.slug} className="aspect-[5/4]" />
             </Reveal>
             <Reveal delay={100}>
               <p className="eyebrow">For {ind.title.toLowerCase()}</p>

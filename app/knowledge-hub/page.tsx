@@ -35,7 +35,7 @@ export default function KnowledgeHubPage() {
           {articles.map((a, i) => (
             <Reveal key={a.slug} delay={(i % 3) * 80}>
               <Link href={`/knowledge-hub/${a.slug}`} className="group block">
-                <ConceptFrame variant={a.scene} label="Illustrative" className="aspect-[4/3]" />
+                <ConceptFrame variant={a.scene} label="Illustrative" seed={a.slug} className="aspect-[4/3]" />
                 <p className="eyebrow mt-5">
                   {a.category} · {a.readTime}
                 </p>

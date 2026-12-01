@@ -1,4 +1,6 @@
 import React from "react";
+import Image from "next/image";
+import { pickPhoto, photoUrl } from "@/lib/photos";
 
 export type SceneVariant =
   | "forest"
@@ -120,13 +122,38 @@ export function Landscape({
   className = "",
   worn = false,
   label,
+  seed,
+  priority = false,
+  sizes = "(min-width: 1024px) 50vw, 100vw",
+  vector = false,
 }: {
   variant?: SceneVariant;
   className?: string;
   /** Draws a visually tired/run-down version (used for the illustrative "before" side). */
   worn?: boolean;
   label?: string;
+  /** Varies which photo is chosen for a scene so repeated scenes don't all look the same. */
+  seed?: string | number;
+  priority?: boolean;
+  sizes?: string;
+  /** Force the vector illustration even when a photo exists. */
+  vector?: boolean;
 }) {
+  const photo = vector ? undefined : pickPhoto(variant, seed);
+  if (photo) {
+    return (
+      <Image
+        src={photoUrl(photo.id)}
+        alt={label || photo.alt}
+        fill
+        sizes={sizes}
+        priority={priority}
+        className={`object-cover ${className}`}
+        style={worn ? { filter: "grayscale(0.9) brightness(0.72) contrast(0.9) sepia(0.25)" } : undefined}
+      />
+    );
+  }
+
   const id = `${variant}${worn ? "-w" : ""}`;
   const base = variant === "blueprint" ? null : palettes[variant === "aerial" ? "forest" : variant];
 
@@ -359,15 +386,19 @@ export function ConceptFrame({
   label = "Concept · Illustrative",
   className = "",
   alt,
+  seed,
+  sizes = "(min-width: 1024px) 33vw, (min-width: 640px) 50vw, 100vw",
 }: {
   variant: SceneVariant;
   label?: string;
   className?: string;
   alt?: string;
+  seed?: string | number;
+  sizes?: string;
 }) {
   return (
     <figure className={`relative overflow-hidden bg-card ${className}`}>
-      <Landscape variant={variant} label={alt} />
+      <Landscape variant={variant} label={alt} seed={seed} sizes={sizes} />
       <figcaption className="absolute bottom-3 left-3 bg-charcoal/80 px-2.5 py-1 text-[0.65rem] font-semibold uppercase tracking-[0.16em] text-offwhite">
         {label}
       </figcaption>

@@ -31,6 +31,7 @@ const staticRoutes = [
   "/faq",
   "/work-with-us",
   "/contact",
+  "/photo-credits",
 ];
 
 export default function sitemap(): MetadataRoute.Sitemap {

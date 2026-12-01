@@ -38,7 +38,7 @@ export default async function ArticlePage({ params }: Props) {
           </p>
           <h1 className="display-serif mt-4 max-w-4xl text-4xl sm:text-5xl md:text-6xl">{a.title}</h1>
           <p className="mt-6 max-w-2xl text-xl leading-relaxed text-fg/75">{a.excerpt}</p>
-          <ConceptFrame variant={a.scene} label="Illustrative" className="mt-12 aspect-[16/8] w-full" />
+          <ConceptFrame variant={a.scene} label="Illustrative" seed={a.slug} sizes="(min-width: 1280px) 1200px, 100vw" className="mt-12 aspect-[16/8] w-full" />
           <div className="mx-auto mt-14 max-w-2xl">
             {a.sections.map((s) => (
               <section key={s.heading} className="mb-10">
