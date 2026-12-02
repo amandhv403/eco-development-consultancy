@@ -19,7 +19,6 @@ export type Photo = {
 
 export const photos: Partial<Record<SceneVariant, Photo[]>> = {
   forest: [
-    { id: 4827, alt: "Tall pine forest wrapped in morning mist", by: "Jaymantri" },
     { id: 105813, alt: "Dense green pine trees shrouded in fog", by: "Vladimir Kudinov" },
     { id: 3312677, alt: "Aerial view of a misty pine forest", by: "Rok Romih" },
   ],
@@ -32,7 +31,6 @@ export const photos: Partial<Record<SceneVariant, Photo[]>> = {
     { id: 32766721, alt: "Lush village landscape with a large tree and open sky in Netrokona, Bangladesh", by: "Shamim Hossain" },
     { id: 2131651, alt: "Terraced green rice fields under a dramatic sky", by: "Quang Nguyen Vinh" },
     { id: 20035918, alt: "Dirt road leading to a rice field in Chandpur, Bangladesh", by: "Adil Ahnaf" },
-    { id: 7206099, alt: "Wide green paddy fields seen from above", by: "thanhhoa tran" },
   ],
   aerial: [
     { id: 3030296, alt: "Aerial view of a patchwork of farmland plots", by: "K" },
@@ -49,14 +47,12 @@ export const photos: Partial<Record<SceneVariant, Photo[]>> = {
   ],
   resort: [
     { id: 5318066, alt: "Tropical resort exterior with palm trees and water features", by: "jovan curayag" },
-    { id: 1488327, alt: "Tropical villa with a private pool and palm trees", by: "thanhhoa tran" },
   ],
   treehouse: [
     { id: 10511470, alt: "Elevated treehouse-style cabin among forest foliage", by: "Andrea Davis" },
     { id: 3700226, alt: "Wooden treehouse in lush jungle", by: "Tiff Ng" },
   ],
   dusk: [
-    { id: 7166, alt: "Sunset over a calm lake with silhouetted trees", by: "Free Nature Stock" },
     { id: 8655214, alt: "Golden sunset over wetlands with silhouetted trees", by: "Tom Fisk" },
     { id: 14549478, alt: "Sunset over a calm mountain lake", by: "Johannes Plenio" },
   ],
